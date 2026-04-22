@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+httpx
+PyJWT
+
+langgraph
+langchain-core
+langchain-openai
+langchain-anthropic
